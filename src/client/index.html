@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#15151c">
+<title>Guilda das Dimensões</title>
+<link rel="stylesheet" href="/style.css">
+<script type="module" src="/main.js"></script>
+</head>
+<body>
+<div id="app">
+<header class="masthead"><div class="brand"><span class="sigil" aria-hidden="true">✦</span><div><small>RPG DE EXPLORAÇÃO</small><h1>Guilda das Dimensões</h1></div></div><div id="online" role="status">Conectando</div></header>
+<nav id="nav" aria-label="Locais"></nav>
+<main class="layout">
+ <section class="world">
+  <div class="scene-heading"><div><small id="eyebrow">GUILDA DOS EXPLORADORES</small><h2 id="location">Salão da Guilda</h2></div><span id="stage"></span></div>
+  <div class="canvas-wrap"><canvas id="map" width="960" height="528" aria-label="Mapa em pixel art do local atual"></canvas><div class="scene-glow"></div></div>
+  <div id="controls"></div>
+ </section>
+ <aside class="panel" id="panel" aria-label="Ações e progresso"></aside>
+</main>
+<footer><span>Guilda das Dimensões</span><span>Progresso salvo neste navegador</span></footer>
+</div>
+<div id="notice" role="status" aria-live="polite"></div>
+</body>
+</html>
