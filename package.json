@@ -1,1 +1,1 @@
-{"name":"guilda-das-dimensoes","private":true,"type":"module","scripts":{"start":"node src/server/index.js","test":"node --test"},"dependencies":{"ws":"^8.18.0"}}
+{"name":"dungeon-reliquary","private":true,"type":"module","scripts":{"start":"node src/server/index.js","test":"node --test"},"dependencies":{"ws":"^8.18.0"}}

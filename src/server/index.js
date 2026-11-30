@@ -187,4 +187,4 @@ setInterval(()=>{
  }
 },60000).unref()
 const port=Number(process.env.PORT||8787)
-service.listen(port,process.env.GUILDA_HOST||'0.0.0.0',()=>console.log('Guilda das Dimensões em http://localhost:'+service.address().port))
+service.listen(port,process.env.GUILDA_HOST||'0.0.0.0',()=>console.log('Dungeon Reliquary em http://localhost:'+service.address().port))

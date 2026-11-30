@@ -1,4 +1,4 @@
-# Guilda das Dimensões
+# Dungeon Reliquary
 
 Nome provisório. A primeira entrega é um RPG 2D original em pixel art, jogável no navegador em solo e em coop online para até quatro pessoas. A campanha inclui as seis dimensões. Uma versão instalável é uma etapa futura.
 

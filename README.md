@@ -1,4 +1,4 @@
-# Guilda das Dimensões
+# Dungeon Reliquary
 
 Protótipo de RPG em pixel art para navegador. A campanha pode ser jogada em solo com aliados recrutados ou em salas cooperativas para até quatro jogadores.
 
